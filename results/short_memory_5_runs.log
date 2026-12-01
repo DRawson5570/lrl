@@ -1,0 +1,70 @@
+run 1/5
+  before: {'n': 150, 'correct': 105, 'no_verdict': 0, 'fit_right': 64, 'fit_n': 75, 'nofit_right': 41, 'nofit_n': 75}
+  batch 1: 9/10
+  batch 2: 7/10
+  batch 3: 4/10
+  batch 4: 5/10
+  batch 5: 9/10
+  batch 6: 9/10
+  batch 7: 9/10
+  batch 8: 9/10
+  batch 9: 10/10
+  batch 10: 8/10
+  after:  {'n': 150, 'correct': 134, 'no_verdict': 0, 'fit_right': 71, 'fit_n': 75, 'nofit_right': 63, 'nofit_n': 75}  ($0.040)
+run 2/5
+  before: {'n': 150, 'correct': 115, 'no_verdict': 0, 'fit_right': 69, 'fit_n': 75, 'nofit_right': 46, 'nofit_n': 75}
+  batch 1: 8/10
+  batch 2: 9/10
+  batch 3: 9/10
+  batch 4: 7/10
+  batch 5: 10/10
+  batch 6: 10/10
+  batch 7: 9/10
+  batch 8: 9/10
+  batch 9: 9/10
+  batch 10: 10/10
+  after:  {'n': 150, 'correct': 142, 'no_verdict': 0, 'fit_right': 70, 'fit_n': 75, 'nofit_right': 72, 'nofit_n': 75}  ($0.082)
+run 3/5
+  before: {'n': 150, 'correct': 111, 'no_verdict': 0, 'fit_right': 67, 'fit_n': 75, 'nofit_right': 44, 'nofit_n': 75}
+  batch 1: 7/10
+  batch 2: 7/10
+  batch 3: 7/10
+  batch 4: 5/10
+  batch 5: 10/10
+  batch 6: 9/10
+  batch 7: 10/10
+  batch 8: 10/10
+  batch 9: 8/10
+  batch 10: 9/10
+  after:  {'n': 150, 'correct': 135, 'no_verdict': 0, 'fit_right': 62, 'fit_n': 75, 'nofit_right': 73, 'nofit_n': 75}  ($0.125)
+run 4/5
+  before: {'n': 150, 'correct': 104, 'no_verdict': 0, 'fit_right': 72, 'fit_n': 75, 'nofit_right': 32, 'nofit_n': 75}
+  batch 1: 9/10
+  batch 2: 8/10
+  batch 3: 6/10
+  batch 4: 8/10
+  batch 5: 8/10
+  batch 6: 9/10
+  batch 7: 9/10
+  batch 8: 10/10
+  batch 9: 9/10
+  batch 10: 10/10
+  after:  {'n': 150, 'correct': 143, 'no_verdict': 1, 'fit_right': 72, 'fit_n': 75, 'nofit_right': 71, 'nofit_n': 75}  ($0.171)
+run 5/5
+  before: {'n': 150, 'correct': 103, 'no_verdict': 0, 'fit_right': 70, 'fit_n': 75, 'nofit_right': 33, 'nofit_n': 75}
+  batch 1: 8/10
+  batch 2: 7/10
+  batch 3: 7/10
+  batch 4: 6/10
+  batch 5: 9/10
+  batch 6: 9/10
+  batch 7: 8/10
+  batch 8: 10/10
+  batch 9: 10/10
+  batch 10: 9/10
+  after:  {'n': 150, 'correct': 123, 'no_verdict': 1, 'fit_right': 70, 'fit_n': 75, 'nofit_right': 53, 'nofit_n': 75}  ($0.221)
+run 1: 105/150 -> 134/150
+run 2: 115/150 -> 142/150
+run 3: 111/150 -> 135/150
+run 4: 104/150 -> 143/150
+run 5: 103/150 -> 123/150

@@ -1,0 +1,70 @@
+run 1/5
+  before: {'n': 150, 'correct': 108, 'no_verdict': 0, 'fit_right': 71, 'fit_n': 75, 'nofit_right': 37, 'nofit_n': 75}
+  batch 1: truly 10/10, shown 10/10
+  batch 2: truly 6/10, shown 6/10
+  batch 3: truly 9/10, shown 9/10
+  batch 4: truly 8/10, shown 8/10
+  batch 5: truly 7/10, shown 7/10
+  batch 6: truly 9/10, shown 9/10
+  batch 7: truly 9/10, shown 9/10
+  batch 8: truly 9/10, shown 9/10
+  batch 9: truly 9/10, shown 9/10
+  batch 10: truly 8/10, shown 8/10
+  after:  {'n': 150, 'correct': 142, 'no_verdict': 1, 'fit_right': 70, 'fit_n': 75, 'nofit_right': 72, 'nofit_n': 75}  ($0.053)
+run 2/5
+  before: {'n': 150, 'correct': 110, 'no_verdict': 0, 'fit_right': 72, 'fit_n': 75, 'nofit_right': 38, 'nofit_n': 75}
+  batch 1: truly 9/10, shown 9/10
+  batch 2: truly 7/10, shown 7/10
+  batch 3: truly 8/10, shown 8/10
+  batch 4: truly 8/10, shown 8/10
+  batch 5: truly 9/10, shown 9/10
+  batch 6: truly 10/10, shown 10/10
+  batch 7: truly 9/10, shown 9/10
+  batch 8: truly 10/10, shown 10/10
+  batch 9: truly 9/10, shown 9/10
+  batch 10: truly 6/10, shown 6/10
+  after:  {'n': 150, 'correct': 131, 'no_verdict': 0, 'fit_right': 59, 'fit_n': 75, 'nofit_right': 72, 'nofit_n': 75}  ($0.101)
+run 3/5
+  before: {'n': 150, 'correct': 105, 'no_verdict': 0, 'fit_right': 72, 'fit_n': 75, 'nofit_right': 33, 'nofit_n': 75}
+  batch 1: truly 7/10, shown 7/10
+  batch 2: truly 7/10, shown 7/10
+  batch 3: truly 9/10, shown 9/10
+  batch 4: truly 8/10, shown 8/10
+  batch 5: truly 8/10, shown 8/10
+  batch 6: truly 9/10, shown 9/10
+  batch 7: truly 8/10, shown 8/10
+  batch 8: truly 9/10, shown 9/10
+  batch 9: truly 7/10, shown 7/10
+  batch 10: truly 7/10, shown 7/10
+  after:  {'n': 150, 'correct': 137, 'no_verdict': 0, 'fit_right': 66, 'fit_n': 75, 'nofit_right': 71, 'nofit_n': 75}  ($0.148)
+run 4/5
+  before: {'n': 150, 'correct': 108, 'no_verdict': 0, 'fit_right': 68, 'fit_n': 75, 'nofit_right': 40, 'nofit_n': 75}
+  batch 1: truly 9/10, shown 9/10
+  batch 2: truly 7/10, shown 7/10
+  batch 3: truly 7/10, shown 7/10
+  batch 4: truly 7/10, shown 7/10
+  batch 5: truly 8/10, shown 8/10
+  batch 6: truly 8/10, shown 8/10
+  batch 7: truly 10/10, shown 10/10
+  batch 8: truly 8/10, shown 8/10
+  batch 9: truly 10/10, shown 10/10
+  batch 10: truly 10/10, shown 10/10
+  after:  {'n': 150, 'correct': 142, 'no_verdict': 0, 'fit_right': 72, 'fit_n': 75, 'nofit_right': 70, 'nofit_n': 75}  ($0.196)
+run 5/5
+  before: {'n': 150, 'correct': 110, 'no_verdict': 1, 'fit_right': 70, 'fit_n': 75, 'nofit_right': 40, 'nofit_n': 75}
+  batch 1: truly 8/10, shown 8/10
+  batch 2: truly 6/10, shown 6/10
+  batch 3: truly 8/10, shown 8/10
+  batch 4: truly 8/10, shown 8/10
+  batch 5: truly 10/10, shown 10/10
+  batch 6: truly 10/10, shown 10/10
+  batch 7: truly 10/10, shown 10/10
+  batch 8: truly 10/10, shown 10/10
+  batch 9: truly 9/10, shown 9/10
+  batch 10: truly 9/10, shown 9/10
+  after:  {'n': 150, 'correct': 146, 'no_verdict': 0, 'fit_right': 73, 'fit_n': 75, 'nofit_right': 73, 'nofit_n': 75}  ($0.244)
+run 1: 108/150 -> 142/150
+run 2: 110/150 -> 131/150
+run 3: 105/150 -> 137/150
+run 4: 108/150 -> 142/150
+run 5: 110/150 -> 146/150
