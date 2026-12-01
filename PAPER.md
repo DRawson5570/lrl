@@ -1,6 +1,6 @@
 # Linguistic Reinforcement Learning, v2: a small model writes its own instructions and improves on unseen problems
 
-D. Rawson · December 2026
+Douglas Rawson · December 2026
 
 This is a re-run of the scheduling experiment in the first LRL paper
 ([LRL_PAPER.md](https://github.com/DRawson5570/AI-Wisdom-Distillation/blob/main/LRL_PAPER.md), November 2025),
