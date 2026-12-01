@@ -7,7 +7,7 @@ practises, reads its own wrong working, keeps a notebook, and rewrites a page of
 went from 72% to 90–93% on 150 held-out problems after 100 practice problems. Ten runs from scratch, and all ten
 improved. The full write-up, including every run and the limits, is in [PAPER.md](PAPER.md).
 
-**Video (7 minutes):** [Can an AI learn from its own mistakes?](https://github.com/DRawson5570/lrl/releases/download/v2.0/can-an-ai-learn-from-its-own-mistakes.mp4)
+**Video (7 minutes):** [Can an AI learn from its own mistakes?](https://www.youtube.com/watch?v=jM3PLda4tI8)
 
 ## How it works
 
